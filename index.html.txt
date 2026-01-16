@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>July Wang | 數字營銷與產品運營個人簡歷</title>
+    <style>
+        :root {
+            --primary: #6366f1;
+            --secondary: #a855f7;
+            --text: #1f2937;
+            --bg: #f8fafc;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'PingFang HK', 'Microsoft JhengHei', sans-serif; }
+        body { background-color: var(--bg); color: var(--text); line-height: 1.6; }
+
+        /* 導航欄 */
+        nav {
+            position: fixed; top: 0; width: 100%; background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px); z-index: 1000; padding: 1rem 0; box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        .nav-container { max-width: 1000px; margin: 0 auto; display: flex; justify-content: space-around; }
+        nav a { text-decoration: none; color: var(--text); font-weight: 600; transition: 0.3s; }
+        nav a:hover { color: var(--primary); }
+
+        /* 頂部橫幅 */
+        header {
+            height: 60vh; display: flex; flex-direction: column; justify-content: center; align-items: center;
+            background: linear-gradient(135deg, var(--primary), var(--secondary)); color: white; text-align: center;
+            padding: 20px;
+        }
+        header h1 { font-size: 3.5rem; margin-bottom: 10px; animation: fadeInUp 1s; }
+        header p { font-size: 1.2rem; opacity: 0.9; animation: fadeInUp 1.2s; }
+
+        /* 內容區塊 */
+        .container { max-width: 800px; margin: 40px auto; padding: 0 20px; }
+        section { margin-bottom: 60px; scroll-margin-top: 80px; }
+        h2 { border-left: 5px solid var(--primary); padding-left: 15px; margin-bottom: 30px; font-size: 1.8rem; }
+
+        /* 卡片設計 */
+        .card {
+            background: white; padding: 25px; border-radius: 15px; margin-bottom: 25px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05); cursor: default;
+        }
+        .card:hover { transform: translateY(-5px); box-shadow: 0 12px 20px rgba(0,0,0,0.1); }
+        .card h3 { color: var(--primary); margin-bottom: 5px; }
+        .card .meta { font-size: 0.9rem; color: #6b7280; margin-bottom: 15px; display: flex; justify-content: space-between; }
+        .card ul { padding-left: 18px; }
+        .card li { margin-bottom: 8px; font-size: 0.95rem; }
+
+        /* 技能標籤 */
+        .skills-container { display: flex; flex-wrap: wrap; gap: 10px; }
+        .skill-tag {
+            background: linear-gradient(90deg, #e0e7ff, #f3e8ff); color: var(--primary);
+            padding: 8px 16px; border-radius: 20px; font-weight: 500; font-size: 0.9rem;
+        }
+
+        /* 按鈕 */
+        .btn {
+            display: inline-block; padding: 12px 30px; background: var(--primary); color: white;
+            border-radius: 30px; text-decoration: none; margin-top: 20px; transition: 0.3s;
+        }
+        .btn:hover { background: var(--secondary); transform: scale(1.05); }
+
+        /* 動畫 */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="nav-container">
+        <a href="#about">關於我</a>
+        <a href="#experience">實習經歷</a>
+        <a href="#projects">項目成就</a>
+        <a href="#skills">專業技能</a>
+    </div>
+</nav>
+
+<header>
+    <h1>WANG Qi Yue, July</h1>
+    <p>數字營銷 | 產品運營 | 數據驅動增長</p>
+    <p style="margin-top:10px; font-size: 1rem;">(852) 5956-0291 | queiyw0209@foxmail.com</p>
+    <a href="mailto:queiyw0209@foxmail.com" class="btn">聯繫我</a>
+</header>
+
+<div class="container">
+    <section id="about">
+        <h2>教育背景</h2>
+        <div class="card">
+            <h3>香港城市大學</h3>
+            <p class="meta"><span>中文文學碩士</span> <span>GPA: 3.37/4.3</span></p>
+            <h3>廣東財經大學</h3>
+            <p class="meta"><span>文化產業管理學士</span> <span>GPA: 3.56/5.0</span></p>
+            <p>• 榮獲院長獎學金</p>
+        </div>
+    </section>
+
+    <section id="experience">
+        <h2>實習經歷</h2>
+        <div class="card">
+            <h3>Offer Today - 用戶增長實習生 (香港)</h3>
+            <p class="meta"><span>2024.10 - 2024.12</span></p>
+            <ul>
+                <li>負責小紅書香港市場本地化運營，通過 A/B 測試優化內容，實現粉絲月增長 10%，單篇最高觸達 3000+ [cite: 16, 17]。</li>
+                <li>收集 50+ 用戶反饋，轉化為產品需求，直接優化新版本激活流程 [cite: 18, 19]。</li>
+                <li>設計並實施郵件合規清單（GDPR/PDPO），在確保合規的同時優化郵件打開率 [cite: 20]。</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>百度 - 商業產品/業務分析實習生 (廣州)</h3>
+            <p class="meta"><span>2024.04 - 2024.08</span></p>
+            <ul>
+                <li>主導支付漏斗優化，通過原型設計與技術協作，提升轉化率約 25% 。</li>
+                <li>設計階梯式激勵機制與抽獎系統，成功激活 3,000+ 日活付費用戶 [cite: 23, 24]。</li>
+                <li>構建用戶分層任務體系，實現 55% 任務完成率，有效提升用戶參與度 [cite: 25]。</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>字節跳動 (TikTok) - 電商活動實習生 (廣州)</h3>
+            <p class="meta"><span>2023.12 - 2024.02</span></p>
+            <ul>
+                <li>策劃黑五及聖誕活動，協調跨部門解決物流瓶頸，推動渠道滲透率增長 18% [cite: 28, 29]。</li>
+                <li>建立資源轉化率模型，分析萬級數據點，優化資源配置效率達 22% [cite: 30, 31]。</li>
+                <li>制定電商商品合規清單，審核 30+ SKUs 並生成風險緩釋報告 [cite: 32, 33]。</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>項目成就</h2>
+        <div class="card">
+            <h3>「挑战杯」廣東省大學生創業大賽 - 決賽入圍</h3>
+            <p>設計農村留守兒童心理教育課程，利用 5 年數據調整產品策略，確保課程符合心理學專業需求 [cite: 36, 37]。</p>
+        </div>
+        <div class="card">
+            <h3>She Does - 西關小姐：女性主義城市漫步</h3>
+            <p>作為隊長帶領跨職能團隊，以女性主義視角策劃沉浸式文化體驗營銷方案 [cite: 39, 40]。</p>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>專業技能</h2>
+        <div class="skills-container">
+            <div class="skill-tag">Google Analytics</div>
+            <div class="skill-tag">CRM Strategy</div>
+            <div class="skill-tag">A/B Testing</div>
+            <div class="skill-tag">SQL</div>
+            <div class="skill-tag">Figma</div>
+            <div class="skill-tag">PRD Writing</div>
+            <div class="skill-tag">數據驅動</div>
+            <div class="skill-tag">粵語/普通話 (母語)</div>
+        </div>
+    </section>
+</div>
+
+<footer style="text-align: center; padding: 40px; color: #9ca3af; font-size: 0.8rem;">
+    © 2025 by July Wang. Powered by AI Technology.
+</footer>
+
+<script>
+    // 平滑滾動腳本
+    document.querySelectorAll('nav a').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            e.preventDefault();
+            document.querySelector(this.getAttribute('href')).scrollIntoView({
+                behavior: 'smooth'
+            });
+        });
+    });
+</script>
+
+</body>
+</html>
